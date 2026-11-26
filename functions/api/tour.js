@@ -38,7 +38,6 @@ const escapeHtml = (value) =>
     !email ||
     !childName ||
     !childDob ||
-    !desiredStart ||
     !interest
   ) {
     return new Response(
@@ -95,7 +94,7 @@ ${questions}
 
 Thank you for your interest in Together We Grow Montessori School.
 
-Your inquiry has been successfully received. Our admissions team will review your information and contact you within 1–2 business days.
+We’ve received your inquiry. If you registered interest in a future tour, please note that tour dates are to be announced. This message does not confirm a booking. Our admissions team will review your information and contact you within 1–2 business days.
 
 If you have any questions in the meantime, please feel free to reply to this email.
 
@@ -153,7 +152,7 @@ Nurturing independence. Inspiring a lifelong love of learning.`;
   </p>
 
   <p style="font-size:17px;line-height:1.7;margin:0 0 22px;">
-    Your inquiry has been successfully received.
+    We’ve received your inquiry. If you registered interest in a future tour, please note that tour dates are to be announced. This message does not confirm a booking.
   </p>
 
             <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#fff7ef;border:1px solid #f1dacb;border-radius:16px;margin:22px 0;">
